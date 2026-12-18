@@ -120,7 +120,7 @@
     <text x="60" y="100" font-family="monospace" font-size="13.5"><tspan fill="#9d7bc7">"username"</tspan><tspan fill="#7e6994">: </tspan><tspan fill="#f3e8ff">"josiascardosodias-glitch"</tspan><tspan fill="#7e6994">,</tspan></text>
   </g>
   <g clip-path="url(#jpLine3)">
-    <text x="60" y="120" font-family="monospace" font-size="13.5"><tspan fill="#9d7bc7">"repositories"</tspan><tspan fill="#7e6994">: </tspan><tspan fill="#a855f7" font-weight="bold">13</tspan><tspan fill="#7e6994">,</tspan></text>
+    <text x="60" y="120" font-family="monospace" font-size="13.5"><tspan fill="#9d7bc7">"repositories"</tspan><tspan fill="#7e6994">: </tspan><tspan fill="#a855f7" font-weight="bold">8</tspan><tspan fill="#7e6994">,</tspan></text>
   </g>
   <g clip-path="url(#jpLine4)">
     <text x="60" y="140" font-family="monospace" font-size="13.5"><tspan fill="#9d7bc7">"stars"</tspan><tspan fill="#7e6994">: </tspan><tspan fill="#a855f7" font-weight="bold">0</tspan><tspan fill="#7e6994">,</tspan></text>
@@ -129,16 +129,16 @@
     <text x="60" y="160" font-family="monospace" font-size="13.5"><tspan fill="#9d7bc7">"forks"</tspan><tspan fill="#7e6994">: </tspan><tspan fill="#a855f7" font-weight="bold">0</tspan><tspan fill="#7e6994">,</tspan></text>
   </g>
   <g clip-path="url(#jpLine6)">
-    <text x="60" y="180" font-family="monospace" font-size="13.5"><tspan fill="#9d7bc7">"total_commits"</tspan><tspan fill="#7e6994">: </tspan><tspan fill="#a855f7" font-weight="bold">535</tspan><tspan fill="#7e6994">,</tspan></text>
+    <text x="60" y="180" font-family="monospace" font-size="13.5"><tspan fill="#9d7bc7">"total_commits"</tspan><tspan fill="#7e6994">: </tspan><tspan fill="#a855f7" font-weight="bold">163</tspan><tspan fill="#7e6994">,</tspan></text>
   </g>
   <g clip-path="url(#jpLine7)">
-    <text x="60" y="200" font-family="monospace" font-size="13.5"><tspan fill="#9d7bc7">"last_commit"</tspan><tspan fill="#7e6994">: </tspan><tspan fill="#f3e8ff">"2026-12-17"</tspan><tspan fill="#7e6994">,</tspan></text>
+    <text x="60" y="200" font-family="monospace" font-size="13.5"><tspan fill="#9d7bc7">"last_commit"</tspan><tspan fill="#7e6994">: </tspan><tspan fill="#f3e8ff">"2026-12-18"</tspan><tspan fill="#7e6994">,</tspan></text>
   </g>
   <g clip-path="url(#jpLine8)">
-    <text x="60" y="220" font-family="monospace" font-size="13.5"><tspan fill="#9d7bc7">"pull_requests"</tspan><tspan fill="#7e6994">: </tspan><tspan fill="#a855f7" font-weight="bold">32</tspan><tspan fill="#7e6994">,</tspan></text>
+    <text x="60" y="220" font-family="monospace" font-size="13.5"><tspan fill="#9d7bc7">"pull_requests"</tspan><tspan fill="#7e6994">: </tspan><tspan fill="#a855f7" font-weight="bold">2</tspan><tspan fill="#7e6994">,</tspan></text>
   </g>
   <g clip-path="url(#jpLine9)">
-    <text x="60" y="240" font-family="monospace" font-size="13.5"><tspan fill="#9d7bc7">"issues"</tspan><tspan fill="#7e6994">: </tspan><tspan fill="#a855f7" font-weight="bold">10</tspan></text>
+    <text x="60" y="240" font-family="monospace" font-size="13.5"><tspan fill="#9d7bc7">"issues"</tspan><tspan fill="#7e6994">: </tspan><tspan fill="#a855f7" font-weight="bold">0</tspan></text>
   </g>
   <g clip-path="url(#jpLine10)">
     <text x="42" y="260" fill="#7e6994" font-family="monospace" font-size="13.5">}</text>
