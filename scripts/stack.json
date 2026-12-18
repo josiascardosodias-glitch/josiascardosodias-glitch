@@ -1,0 +1,7 @@
+{
+  "_comentario": "Base curada da Stack Matrix. O generate-stack-matrix.mjs soma a isso o que detecta nas linguagens e tópicos dos repositórios públicos. Edite aqui para acrescentar ou tirar tecnologias.",
+  "LANGUAGES": ["HTML", "CSS", "JAVASCRIPT", "TYPESCRIPT", "JAVA", "PYTHON", "C", "SHELL"],
+  "FRONTEND": ["REACT", "VITE", "BOOTSTRAP", "TAILWIND CSS", "REACT NATIVE", "EXPO", "REMOTION"],
+  "BACKEND & APIs": ["NODE.JS", "EXPRESS", "SPRING", "APPS SCRIPT", "OLLAMA"],
+  "TOOLS & INFRA": ["MYSQL", "DOCKER", "GIT", "GITHUB", "GITHUB ACTIONS", "VERCEL", "LINUX", "NPM", "VS CODE", "INTELLIJ IDEA", "PYCHARM", "FIGMA"]
+}
