@@ -19,9 +19,20 @@ async function fetchJson(url, extraHeaders = {}) {
 }
 
 export async function getTelemetryData() {
-  const repos = await fetchJson(
-    `https://api.github.com/users/${USERNAME}/repos?per_page=100&type=owner`
-  );
+  // /users/{user}/repos só devolve repositórios públicos, mesmo com token.
+  // Com um token pessoal (GH_PAT), /user/repos inclui os privados; o GITHUB_TOKEN
+  // padrão do Actions não tem acesso a essa rota, então cai para a lista pública.
+  let repos;
+  try {
+    repos = await fetchJson(
+      'https://api.github.com/user/repos?per_page=100&affiliation=owner'
+    );
+  } catch {
+    console.warn('::warning::Sem GH_PAT: contando só os repositórios públicos.');
+    repos = await fetchJson(
+      `https://api.github.com/users/${USERNAME}/repos?per_page=100&type=owner`
+    );
+  }
 
   const [commitsRes, prsRes, issuesRes] = await Promise.all([
     fetchJson(
@@ -70,4 +81,11 @@ export function renderEventHorizon(data) {
 
 export function renderTelemetryPayload(data) {
   renderTemplate('telemetry-payload.svg', data);
+}
+
+export function renderCommitPulse(data) {
+  renderTemplate('commit-pulse.svg', {
+    total: data.total_commits,
+    last_sync: data.last_commit,
+  });
 }

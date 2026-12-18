@@ -1,8 +1,14 @@
-import { getTelemetryData, renderEventHorizon, renderTelemetryPayload } from './lib/telemetry.mjs';
+import {
+  getTelemetryData,
+  renderCommitPulse,
+  renderEventHorizon,
+  renderTelemetryPayload,
+} from './lib/telemetry.mjs';
 
 const data = await getTelemetryData();
 
 renderTelemetryPayload(data);
 renderEventHorizon(data);
+renderCommitPulse(data);
 
-console.log('telemetry-payload.svg e event-horizon.svg atualizados:', data);
+console.log('telemetry-payload.svg, event-horizon.svg e commit-pulse.svg atualizados:', data);

@@ -181,7 +181,7 @@
       <text x="16" y="25" fill="#6b5b7b" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="0.8">COMMITS</text>
     </g>
     <g clip-path="url(#ehClipV1)">
-      <text x="16" y="56" fill="#a855f7" font-family="monospace" font-size="24" font-weight="bold">162</text>
+      <text x="16" y="56" fill="#a855f7" font-family="monospace" font-size="24" font-weight="bold">535</text>
     </g>
   </g>
 
@@ -192,7 +192,7 @@
       <text x="16" y="25" fill="#6b5b7b" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="0.8">REPOS</text>
     </g>
     <g clip-path="url(#ehClipV2)">
-      <text x="16" y="56" fill="#f3e8ff" font-family="monospace" font-size="24" font-weight="bold">08</text>
+      <text x="16" y="56" fill="#f3e8ff" font-family="monospace" font-size="24" font-weight="bold">13</text>
     </g>
   </g>
 
@@ -203,7 +203,7 @@
       <text x="16" y="25" fill="#6b5b7b" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="0.8">PULL REQ</text>
     </g>
     <g clip-path="url(#ehClipV3)">
-      <text x="16" y="56" fill="#a855f7" font-family="monospace" font-size="24" font-weight="bold">02</text>
+      <text x="16" y="56" fill="#a855f7" font-family="monospace" font-size="24" font-weight="bold">32</text>
     </g>
   </g>
 
@@ -214,7 +214,7 @@
       <text x="16" y="25" fill="#6b5b7b" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="0.8">LAST SYNC</text>
     </g>
     <g clip-path="url(#ehClipV4)">
-      <text x="16" y="53" fill="#f3e8ff" font-family="monospace" font-size="16" font-weight="bold">2026-11-19</text>
+      <text x="16" y="53" fill="#f3e8ff" font-family="monospace" font-size="16" font-weight="bold">2026-12-17</text>
     </g>
   </g>
 </svg>
